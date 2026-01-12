@@ -1,0 +1,202 @@
+{
+  "extName": {
+    "message": "AI-Translate",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Intelligent AI translation plugin powered by DeepSeek API, supporting text selection translation, full page translation and more",
+    "description": "Extension description"
+  },
+  "translateBtn": {
+    "message": "Translate",
+    "description": "Translate button text"
+  },
+  "translating": {
+    "message": "Translating...",
+    "description": "Translating status"
+  },
+  "copySuccess": {
+    "message": "Copied to clipboard",
+    "description": "Copy success message"
+  },
+  "copyFailed": {
+    "message": "Copy failed",
+    "description": "Copy failed message"
+  },
+  "favoriteAdded": {
+    "message": "Added to favorites",
+    "description": "Favorite added message"
+  },
+  "favoriteRemoved": {
+    "message": "Removed from favorites",
+    "description": "Favorite removed message"
+  },
+  "settingsTitle": {
+    "message": "Settings",
+    "description": "Settings page title"
+  },
+  "apiConfig": {
+    "message": "API Configuration",
+    "description": "API config title"
+  },
+  "apiKeyLabel": {
+    "message": "API Key",
+    "description": "API Key label"
+  },
+  "apiKeyPlaceholder": {
+    "message": "Enter your DeepSeek API Key",
+    "description": "API Key placeholder"
+  },
+  "apiKeyHint": {
+    "message": "Get API Key: DeepSeek Platform",
+    "description": "API Key hint"
+  },
+  "testConnection": {
+    "message": "Test Connection",
+    "description": "Test connection button"
+  },
+  "connectionSuccess": {
+    "message": "Connection successful",
+    "description": "Connection success message"
+  },
+  "connectionFailed": {
+    "message": "Connection failed",
+    "description": "Connection failed message"
+  },
+  "translateSettings": {
+    "message": "Translation Settings",
+    "description": "Translation settings title"
+  },
+  "defaultTargetLang": {
+    "message": "Default Target Language",
+    "description": "Default target language label"
+  },
+  "translateStyle": {
+    "message": "Translation Style",
+    "description": "Translation style label"
+  },
+  "styleGeneral": {
+    "message": "General",
+    "description": "General style"
+  },
+  "styleAcademic": {
+    "message": "Academic",
+    "description": "Academic style"
+  },
+  "styleCasual": {
+    "message": "Casual",
+    "description": "Casual style"
+  },
+  "styleBusiness": {
+    "message": "Business",
+    "description": "Business style"
+  },
+  "enableSelection": {
+    "message": "Enable Selection Translation",
+    "description": "Enable selection translation toggle"
+  },
+  "enableContextMenu": {
+    "message": "Enable Context Menu",
+    "description": "Enable context menu toggle"
+  },
+  "customPrompt": {
+    "message": "Custom Prompt",
+    "description": "Custom prompt label"
+  },
+  "shortcuts": {
+    "message": "Shortcuts",
+    "description": "Shortcuts title"
+  },
+  "appearance": {
+    "message": "Appearance",
+    "description": "Appearance title"
+  },
+  "themeLight": {
+    "message": "Light",
+    "description": "Light theme"
+  },
+  "themeDark": {
+    "message": "Dark",
+    "description": "Dark theme"
+  },
+  "themeSystem": {
+    "message": "System",
+    "description": "System theme"
+  },
+  "dataManagement": {
+    "message": "Data Management",
+    "description": "Data management title"
+  },
+  "exportData": {
+    "message": "Export Data",
+    "description": "Export data button"
+  },
+  "importData": {
+    "message": "Import Data",
+    "description": "Import data button"
+  },
+  "clearHistory": {
+    "message": "Clear History",
+    "description": "Clear history button"
+  },
+  "clearFavorites": {
+    "message": "Clear Favorites",
+    "description": "Clear favorites button"
+  },
+  "clearCache": {
+    "message": "Clear Cache",
+    "description": "Clear cache button"
+  },
+  "saveSettings": {
+    "message": "Save Settings",
+    "description": "Save settings button"
+  },
+  "settingsSaved": {
+    "message": "Settings saved",
+    "description": "Settings saved message"
+  },
+  "about": {
+    "message": "About",
+    "description": "About title"
+  },
+  "history": {
+    "message": "History",
+    "description": "History tab"
+  },
+  "favorites": {
+    "message": "Favorites",
+    "description": "Favorites tab"
+  },
+  "noHistory": {
+    "message": "No translation history",
+    "description": "No history message"
+  },
+  "noFavorites": {
+    "message": "No favorites yet",
+    "description": "No favorites message"
+  },
+  "errorNoApiKey": {
+    "message": "Please configure your API Key first",
+    "description": "No API Key error"
+  },
+  "errorInvalidApiKey": {
+    "message": "Invalid API Key",
+    "description": "Invalid API Key error"
+  },
+  "errorNetwork": {
+    "message": "Network connection failed",
+    "description": "Network error"
+  },
+  "errorServer": {
+    "message": "Server error, please try again later",
+    "description": "Server error"
+  },
+  "errorRateLimit": {
+    "message": "Rate limit exceeded, please try again later",
+    "description": "Rate limit error"
+  },
+  "contextMenuTranslate": {
+    "message": "Translate with AI-Translate",
+    "description": "Context menu translate option"
+  }
+}

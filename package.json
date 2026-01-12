@@ -1,0 +1,14 @@
+{
+  "name": "ai-translate",
+  "version": "1.0.0",
+  "description": "DeepSeek API 驱动的智能 AI 翻译浏览器插件",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

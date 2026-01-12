@@ -1,0 +1,202 @@
+{
+  "extName": {
+    "message": "AI-Translate",
+    "description": "扩展名称"
+  },
+  "extDescription": {
+    "message": "DeepSeek API 驱动的智能 AI 翻译插件，支持划词翻译、整页翻译等功能",
+    "description": "扩展描述"
+  },
+  "translateBtn": {
+    "message": "翻译",
+    "description": "翻译按钮文本"
+  },
+  "translating": {
+    "message": "翻译中...",
+    "description": "翻译中状态"
+  },
+  "copySuccess": {
+    "message": "已复制到剪贴板",
+    "description": "复制成功提示"
+  },
+  "copyFailed": {
+    "message": "复制失败",
+    "description": "复制失败提示"
+  },
+  "favoriteAdded": {
+    "message": "已添加到收藏",
+    "description": "添加收藏成功"
+  },
+  "favoriteRemoved": {
+    "message": "已从收藏移除",
+    "description": "移除收藏成功"
+  },
+  "settingsTitle": {
+    "message": "设置",
+    "description": "设置页面标题"
+  },
+  "apiConfig": {
+    "message": "API 配置",
+    "description": "API配置标题"
+  },
+  "apiKeyLabel": {
+    "message": "API Key",
+    "description": "API Key标签"
+  },
+  "apiKeyPlaceholder": {
+    "message": "请输入 DeepSeek API Key",
+    "description": "API Key占位符"
+  },
+  "apiKeyHint": {
+    "message": "获取 API Key: DeepSeek 开放平台",
+    "description": "API Key提示"
+  },
+  "testConnection": {
+    "message": "测试连接",
+    "description": "测试连接按钮"
+  },
+  "connectionSuccess": {
+    "message": "连接成功",
+    "description": "连接成功提示"
+  },
+  "connectionFailed": {
+    "message": "连接失败",
+    "description": "连接失败提示"
+  },
+  "translateSettings": {
+    "message": "翻译设置",
+    "description": "翻译设置标题"
+  },
+  "defaultTargetLang": {
+    "message": "默认目标语言",
+    "description": "默认目标语言标签"
+  },
+  "translateStyle": {
+    "message": "翻译风格",
+    "description": "翻译风格标签"
+  },
+  "styleGeneral": {
+    "message": "通用",
+    "description": "通用风格"
+  },
+  "styleAcademic": {
+    "message": "学术",
+    "description": "学术风格"
+  },
+  "styleCasual": {
+    "message": "口语化",
+    "description": "口语化风格"
+  },
+  "styleBusiness": {
+    "message": "商务",
+    "description": "商务风格"
+  },
+  "enableSelection": {
+    "message": "启用划词翻译",
+    "description": "启用划词翻译开关"
+  },
+  "enableContextMenu": {
+    "message": "启用右键菜单",
+    "description": "启用右键菜单开关"
+  },
+  "customPrompt": {
+    "message": "自定义提示词",
+    "description": "自定义提示词标签"
+  },
+  "shortcuts": {
+    "message": "快捷键",
+    "description": "快捷键标题"
+  },
+  "appearance": {
+    "message": "外观",
+    "description": "外观标题"
+  },
+  "themeLight": {
+    "message": "亮色",
+    "description": "亮色主题"
+  },
+  "themeDark": {
+    "message": "暗色",
+    "description": "暗色主题"
+  },
+  "themeSystem": {
+    "message": "跟随系统",
+    "description": "跟随系统主题"
+  },
+  "dataManagement": {
+    "message": "数据管理",
+    "description": "数据管理标题"
+  },
+  "exportData": {
+    "message": "导出数据",
+    "description": "导出数据按钮"
+  },
+  "importData": {
+    "message": "导入数据",
+    "description": "导入数据按钮"
+  },
+  "clearHistory": {
+    "message": "清空历史",
+    "description": "清空历史按钮"
+  },
+  "clearFavorites": {
+    "message": "清空收藏",
+    "description": "清空收藏按钮"
+  },
+  "clearCache": {
+    "message": "清除缓存",
+    "description": "清除缓存按钮"
+  },
+  "saveSettings": {
+    "message": "保存设置",
+    "description": "保存设置按钮"
+  },
+  "settingsSaved": {
+    "message": "设置已保存",
+    "description": "设置保存成功提示"
+  },
+  "about": {
+    "message": "关于",
+    "description": "关于标题"
+  },
+  "history": {
+    "message": "历史",
+    "description": "历史标签"
+  },
+  "favorites": {
+    "message": "收藏",
+    "description": "收藏标签"
+  },
+  "noHistory": {
+    "message": "暂无翻译历史",
+    "description": "无历史记录提示"
+  },
+  "noFavorites": {
+    "message": "暂无收藏",
+    "description": "无收藏提示"
+  },
+  "errorNoApiKey": {
+    "message": "请先配置 API Key",
+    "description": "无API Key错误"
+  },
+  "errorInvalidApiKey": {
+    "message": "API Key 无效",
+    "description": "API Key无效错误"
+  },
+  "errorNetwork": {
+    "message": "网络连接失败",
+    "description": "网络错误"
+  },
+  "errorServer": {
+    "message": "服务器错误，请稍后重试",
+    "description": "服务器错误"
+  },
+  "errorRateLimit": {
+    "message": "请求频率过高，请稍后再试",
+    "description": "频率限制错误"
+  },
+  "contextMenuTranslate": {
+    "message": "使用 AI-Translate 翻译",
+    "description": "右键菜单翻译选项"
+  }
+}

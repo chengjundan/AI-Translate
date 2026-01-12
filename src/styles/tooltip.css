@@ -1,0 +1,266 @@
+/* AI-Translate 翻译弹窗样式 */
+.ai-translate-tooltip {
+  --tt-primary: #4F46E5;
+  --tt-primary-hover: #4338CA;
+  --tt-bg: #ffffff;
+  --tt-bg-secondary: #f9fafb;
+  --tt-text: #111827;
+  --tt-text-secondary: #6b7280;
+  --tt-border: #e5e7eb;
+  --tt-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  --tt-radius: 12px;
+
+  position: fixed;
+  z-index: 2147483647;
+  min-width: 300px;
+  max-width: 450px;
+  background-color: var(--tt-bg);
+  border: 1px solid var(--tt-border);
+  border-radius: var(--tt-radius);
+  box-shadow: var(--tt-shadow);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--tt-text);
+  animation: tooltipFadeIn 0.2s ease;
+}
+
+/* 暗色主题 */
+.ai-translate-tooltip[data-theme="dark"] {
+  --tt-bg: #1f2937;
+  --tt-bg-secondary: #374151;
+  --tt-text: #f9fafb;
+  --tt-text-secondary: #d1d5db;
+  --tt-border: #374151;
+  --tt-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes tooltipFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 头部 */
+.ai-translate-tooltip .tooltip-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--tt-border);
+  background-color: var(--tt-bg-secondary);
+  border-radius: var(--tt-radius) var(--tt-radius) 0 0;
+}
+
+.ai-translate-tooltip .tooltip-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tt-primary);
+}
+
+.ai-translate-tooltip .tooltip-title::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  border-radius: 4px;
+}
+
+.ai-translate-tooltip .tooltip-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.ai-translate-tooltip .tooltip-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--tt-text-secondary);
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.ai-translate-tooltip .tooltip-actions button:hover {
+  background-color: var(--tt-border);
+  color: var(--tt-text);
+}
+
+/* 内容区 */
+.ai-translate-tooltip .tooltip-content {
+  padding: 14px;
+}
+
+.ai-translate-tooltip .source-text {
+  font-size: 13px;
+  color: var(--tt-text-secondary);
+  word-break: break-word;
+  max-height: 80px;
+  overflow-y: auto;
+}
+
+.ai-translate-tooltip .tooltip-divider {
+  height: 1px;
+  background-color: var(--tt-border);
+  margin: 12px 0;
+}
+
+.ai-translate-tooltip .result-text {
+  font-size: 15px;
+  color: var(--tt-text);
+  word-break: break-word;
+  min-height: 24px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.ai-translate-tooltip .result-text.loading {
+  color: var(--tt-text-secondary);
+  font-style: italic;
+}
+
+/* 打字机光标 */
+.ai-translate-tooltip .typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  background-color: var(--tt-primary);
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  animation: cursorBlink 1s step-end infinite;
+}
+
+@keyframes cursorBlink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* 加载状态 */
+.ai-translate-tooltip .loading-dots {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.ai-translate-tooltip .loading-dots span {
+  width: 6px;
+  height: 6px;
+  background-color: var(--tt-primary);
+  border-radius: 50%;
+  animation: dotPulse 1.4s ease-in-out infinite;
+}
+
+.ai-translate-tooltip .loading-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.ai-translate-tooltip .loading-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes dotPulse {
+  0%, 80%, 100% {
+    transform: scale(0.6);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 底部操作栏 */
+.ai-translate-tooltip .tooltip-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--tt-border);
+  background-color: var(--tt-bg-secondary);
+  border-radius: 0 0 var(--tt-radius) var(--tt-radius);
+}
+
+.ai-translate-tooltip .tooltip-footer button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 12px;
+  font-size: 12px;
+  background-color: var(--tt-bg);
+  border: 1px solid var(--tt-border);
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--tt-text-secondary);
+  transition: all 0.2s ease;
+}
+
+.ai-translate-tooltip .tooltip-footer button:hover {
+  background-color: var(--tt-border);
+  color: var(--tt-text);
+}
+
+.ai-translate-tooltip .tooltip-footer button.active {
+  background-color: var(--tt-primary);
+  border-color: var(--tt-primary);
+  color: white;
+}
+
+/* 错误状态 */
+.ai-translate-tooltip .error-message {
+  color: #ef4444;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ai-translate-tooltip .error-message::before {
+  content: '!';
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  background-color: #ef4444;
+  color: white;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* 固定状态 */
+.ai-translate-tooltip.pinned {
+  box-shadow: 0 0 0 2px var(--tt-primary), var(--tt-shadow);
+}
+
+.ai-translate-tooltip.pinned .btn-pin {
+  color: var(--tt-primary) !important;
+}
+
+/* 隐藏状态 */
+.ai-translate-tooltip.hidden {
+  display: none;
+}
+
+/* 响应式 */
+@media (max-width: 480px) {
+  .ai-translate-tooltip {
+    min-width: 280px;
+    max-width: calc(100vw - 20px);
+  }
+}

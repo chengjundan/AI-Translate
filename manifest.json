@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "AI-Translate",
+  "version": "1.0.0",
+  "description": "DeepSeek API 驱动的智能 AI 翻译插件",
+  "default_locale": "zh_CN",
+
+  "permissions": [
+    "storage",
+    "activeTab",
+    "contextMenus",
+    "alarms"
+  ],
+
+  "host_permissions": [
+    "https://api.deepseek.com/*"
+  ],
+
+  "background": {
+    "service_worker": "src/background/index.js",
+    "type": "module"
+  },
+
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_title": "AI-Translate"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content/content.js"],
+      "css": ["src/styles/tooltip.css"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "options_page": "src/options/index.html",
+
+  "commands": {
+    "translate-selection": {
+      "suggested_key": {
+        "default": "Alt+T",
+        "mac": "Alt+T"
+      },
+      "description": "翻译选中文本"
+    },
+    "translate-page": {
+      "suggested_key": {
+        "default": "Alt+P",
+        "mac": "Alt+P"
+      },
+      "description": "翻译整个页面"
+    }
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": ["src/styles/*.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

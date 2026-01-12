@@ -1,0 +1,23 @@
+图标生成说明
+==============
+
+由于无法直接生成 PNG 图片，请按以下步骤生成图标：
+
+方法一：使用图标生成器（推荐）
+1. 用浏览器打开 scripts/generate-icons.html
+2. 点击"下载所有图标"按钮
+3. 将下载的图标文件移动到此目录
+4. 确保文件名为：icon16.png, icon32.png, icon48.png, icon128.png
+
+方法二：使用 SVG 转换
+1. 本目录下已有 icon.svg 文件
+2. 使用在线工具（如 https://convertio.co/svg-png/）转换为 PNG
+3. 分别导出 16x16, 32x32, 48x48, 128x128 四个尺寸
+4. 命名为 icon16.png, icon32.png, icon48.png, icon128.png
+
+方法三：临时测试（可跳过图标）
+1. 修改 manifest.json
+2. 删除所有 icon 相关配置
+3. 扩展将使用默认图标
+
+注意：图标是插件发布到 Chrome Web Store 的必要条件
